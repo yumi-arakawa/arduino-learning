@@ -2,7 +2,7 @@
 
 Three LEDs blinking in a pattern I designed: they gradually turn on, then turn off.
 
-![photo](photo.jpg)
+![IMG_6886](IMG_6886.jpg)
 
 ## What I learned
 - Why each LED needs a 220Ω resistor (Ohm's law)
