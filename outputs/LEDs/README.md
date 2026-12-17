@@ -12,7 +12,7 @@ Three LEDs blinking in a pattern I designed: they gradually turn on, then turn o
 ![IMG_6887](IMG_6887.jpg)
 
 ## Problems and fixes
-- I wasn't able to connect my Arduino Uno to my laptop :(
+- I wasn't being able to connect my Arduino Uno to my laptop :( I did fix that problem by changing the USB port!
 
 ## Wiring
 Pins 13, 12, 11 → 220Ω resistor → LED → GND
