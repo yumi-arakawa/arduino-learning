@@ -9,6 +9,8 @@ Three LEDs blinking in a pattern I designed: they gradually turn on, then turn o
 - How the breadboard rows connect
 - How to measure voltage and resistance with a digital multimeter.
 
+![IMG_6887](IMG_6887.jpg)
+
 ## Problems and fixes
 - I wasn't able to connect my Arduino Uno to my laptop :(
 
