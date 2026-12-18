@@ -16,7 +16,8 @@ This circuit uses PWM in an RGB Module to make the LED cycle smoothly through th
 | 9 | 220Ω → R |
 | 10 | 220Ω → G |
 | 11 | 220Ω → B |
-| GND | − |
+| GND | COM |
+
 ![rgbModuleDiagram](rgbModuleDiagram.jpeg)
 
 ## How it works
