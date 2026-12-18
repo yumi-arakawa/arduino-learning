@@ -2,7 +2,7 @@
 
 A circuit that lights an LED while playing a short melody!
 
-![Demo](demo.gif)
+![buzzerCircuit](buzzerCircuit.png)
 <!-- Or drag a video into this file on github.com. Delete whichever you don't use. -->
 
 ## Parts
@@ -19,7 +19,7 @@ A circuit that lights an LED while playing a short melody!
 | GND | GND rail (-) -> LED - and buzzer - |
 
 <!-- Optional: add a wiring diagram image from Wokwi or Fritzing -->
-<!-- ![Wiring](wiring.png) -->
+![circuitDiagram](circuitDiagram.png)
 
 ## How it works
 Each buzzer frequency represents one note, so playing different frequencies at different rates produces a melody. Also, the LED is turned on throughout.
