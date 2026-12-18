@@ -31,7 +31,7 @@ Each buzzer frequency represents one note, so playing different frequencies at d
 
 ## Problems and fixes
 - **Problem:** The rhythm was incorrect and the pauses sounded off.
-  **Fix:** I doubled the tempo and added the correct number of beats for the pauses.
+- **Fix:** I doubled the tempo and added the correct number of beats for the pauses.
 
 ## Challenge / what I changed
 I added my own song with new notes that have different frequencies, as well as adding an LED for the circuit to incorporate what I have previously learned.
