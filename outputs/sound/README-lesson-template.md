@@ -1,37 +1,41 @@
-# [Lesson number] – [Short title]
+# 1.3 – Sound
 
-One or two sentences: what this build does.
+A circuit that lights an LED while playing a short melody!
 
 ![Demo](demo.gif)
 <!-- Or drag a video into this file on github.com. Delete whichever you don't use. -->
 
 ## Parts
 - Arduino Uno
-- [Part, quantity]
-- [Part, quantity]
+- Passive Buzzer
+- 220Ω Resistor
+- Jumper Wires x5
 
 ## Wiring
 | Arduino pin | Connects to |
 | --- | --- |
-| [pin] | [component / resistor] |
-| GND | [component] |
+| 9 | Buzzer + |
+| 13 | 220Ω resistor -> LED + |
+| GND | GND rail (-) -> LED - and buzzer - |
 
 <!-- Optional: add a wiring diagram image from Wokwi or Fritzing -->
 <!-- ![Wiring](wiring.png) -->
 
 ## How it works
-2–4 sentences explaining the logic in your own words (not the code line by line).
+Each buzzer frequency represents one note, so playing different frequencies at different rates produces a melody. Also, the LED is turned on throughout.
 
 ## What I learned
-- [Concept, e.g. why an LED needs a resistor]
-- [Concept]
+- There are two types of buzzer: active and passive.
+- An active buzzer applies DC voltage to produce sound and has a fixed frequency.
+- A passive buzzer requires an AC signal to produce sound and can emit a wide range of frequencies.
 
 ## Problems and fixes
-- **Problem:** [what went wrong]
-  **Fix:** [what you tried and what worked]
+- **Problem:** The rhythm was incorrect and the pauses sounded off.
+  **Fix:** I doubled the tempo and added the correct number of beats for the pauses.
 
 ## Challenge / what I changed
-[What you added or changed beyond the tutorial]
+I added my own song with new notes that have different frequencies, as well as adding an LED for the circuit to incorporate what I have previously learned.
 
 ## Credits
-Based on [tutorial name + link]. Everything in the challenge section is my own work.
+Based on [Sparkfun Electronics' Experiment 11: Using a Piezo Buzzer
+](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-11-using-a-piezo-buzzer). Everything in the challenge section is my own work.
