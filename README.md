@@ -10,8 +10,8 @@ lesson and build, including what broke and how I fixed it.
 
 | # | Build | Concepts | Status |
 | --- | --- | --- | --- |
-| 1.1 | [LED pattern](LEDs) | Ohm's law, breadboard | ✅ |
-| 1.2 | [RGB rainbow](PWM) | PWM, duty cycle | ✅ |
+| 1.1 | [LED pattern](outputs/LEDs) | Ohm's law, breadboard | ✅ |
+| 1.2 | [RGB rainbow](outputs/PWM) | PWM, duty cycle | ✅ |
 | 1.3 | Buzzer melody | tone(), frequency | 🔄 In progress |
 | MB01 | Traffic light | Combining outputs | ⬜ |
 
