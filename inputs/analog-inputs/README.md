@@ -75,4 +75,4 @@ frequency = 130.81 × 2^(n / 12) × 2^octave
 The base lesson blinked an LED at a speed set by a potentiometer. I designed the theremin myself: auto-calibration, the note math, octave control and the Serial output.
 
 ## Credits
-Base circuit from (Experiment 6: Reading a Photoresistor)[https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-6-reading-a-photoresistor] and (Experiment 2: Reading a Potentiometer)[https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-2-reading-a-potentiometer]. The theremin design and code are my own work.
+Base circuit from [Experiment 6: Reading a Photoresistor](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-6-reading-a-photoresistor) and [Experiment 2: Reading a Potentiometer](https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-2-reading-a-potentiometer). The theremin design and code are my own work.
