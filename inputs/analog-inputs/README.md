@@ -2,7 +2,7 @@
 
 This circuit is a light theremin: moving my hand over a photoresistor plays the notes of the C major scale on a buzzer, and a potentiometer picks the octave.
 
-![theremin-demo](theremin-demo.mp4)
+[Theremin Demo](https://github.com/yumi-arakawa/arduino-learning/blob/144173270a1f78edcf498f45dcd0c341055e89bd/inputs/analog-inputs/theremin-demo.mp4)
 ![serial-monitor-short](serial-monitor-short.mp4)
 
 ## Parts
