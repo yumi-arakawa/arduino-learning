@@ -33,10 +33,13 @@ Each press adds 1 to the count, and mode = count % 4 picks the color: 0 red → 
 
 ## Problems and fixes
 - **Problem:** All LEDs turned on at the same time when the button was pressed, and turned off when it wasn't. Only a few colors worked because the count was increased multiple times for a single press.
+  
   **Fix:** I added a new variable to the code that checked if the button was previously pressed; that way, it would change colors only if it wasn't previously pressed.
 - **Problem:** One press was counted multiple times
+  
   **Fix:** I moved count++ inside the button check.
 - **Problem:** The previous state check variable reset every loop.
+  
   **Fix:** It was moved outside the loop and assigned a value of false at the very beginning.
 
 ## Challenge / what I changed
