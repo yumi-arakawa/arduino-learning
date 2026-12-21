@@ -1,37 +1,46 @@
-# [Lesson number] – [Short title]
+# 2.1 – Buttons
 
-One or two sentences: what this build does.
+This circuit has one button that, when clicked, cycles through 4 different LED colors.
 
-![Demo](demo.gif)
-<!-- Or drag a video into this file on github.com. Delete whichever you don't use. -->
+![clickcolorchange](clickcolorchange.gif)
 
 ## Parts
 - Arduino Uno
-- [Part, quantity]
-- [Part, quantity]
+- Button
+- RGB Module
+- 10kΩ Resistor
+- Jumper Wires x8
 
 ## Wiring
 | Arduino pin | Connects to |
 | --- | --- |
-| [pin] | [component / resistor] |
-| GND | [component] |
+| 9 | RGB module R |
+| 10 | RGB module G |
+| 11 | RGB module B |
+| 12 | Button (one leg) + 10kΩ resistor → GND (pull-down) |
+| 5V | Button (other leg) |
+| GND | RGB module COM, 10kΩ resistor |
 
-<!-- Optional: add a wiring diagram image from Wokwi or Fritzing -->
-<!-- ![Wiring](wiring.png) -->
+![circuit](circuit.png)
 
 ## How it works
-2–4 sentences explaining the logic in your own words (not the code line by line).
+Each press adds 1 to the count, and mode = count % 4 picks the color: 0 red → 1 yellow → 2 green → 3 blue, then back to red. To count each press only once, the code remembers whether the button was pressed in the previous loop and counts only when it changes from not pressed to pressed. This is called edge detection.
 
 ## What I learned
-- [Concept, e.g. why an LED needs a resistor]
-- [Concept]
+- What pull-up resistors are and how they apply to buttons.
+- How a pull-down resistor (10kΩ to GND) keeps the input LOW when the button isn't pressed, so it doesn't float and read random values.
+- How switches work in a circuit.
 
 ## Problems and fixes
-- **Problem:** [what went wrong]
-  **Fix:** [what you tried and what worked]
+- **Problem:** All LEDs turned on at the same time when the button was pressed, and turned off when it wasn't. Only a few colors worked because the count was increased multiple times for a single press.
+  **Fix:** I added a new variable to the code that checked if the button was previously pressed; that way, it would change colors only if it wasn't previously pressed.
+- **Problem:** One press was counted multiple times
+  **Fix:** I moved count++ inside the button check.
+- **Problem:** The previous state check variable reset every loop.
+  **Fix:** It was moved outside the loop and assigned a value of false at the very beginning.
 
 ## Challenge / what I changed
-[What you added or changed beyond the tutorial]
+I added an RGB Module that changed colors depending on the button clicks and cycled through 4 different colors. 
 
 ## Credits
-Based on [tutorial name + link]. Everything in the challenge section is my own work.
+Based on [Arduino – Turn LED ON and OFF With Button](https://roboticsbackend.com/arduino-turn-led-on-and-off-with-button/). Everything in the challenge section is my own work.
