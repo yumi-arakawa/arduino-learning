@@ -41,7 +41,7 @@ lesson and build, including what broke and how I fixed it.
 
 ## Setup
 - Board: Arduino Uno R3 (CH340 clone)
-- IDE: Arduino IDE 2.x on macOS
+- IDE: Arduino IDE 2.3.10 on macOS
 - Kit: Uno R3 starter kit (RFID, sensors, displays, motors)
 
 ## Skills so far
