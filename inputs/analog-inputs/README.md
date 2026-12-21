@@ -2,7 +2,8 @@
 
 This circuit is a light theremin: moving my hand over a photoresistor plays the notes of the C major scale on a buzzer, and a potentiometer picks the octave.
 
-<!-- On github.com: click ✏️ and drag theremin-demo.mp4 here -->
+![theremin-demo](theremin-demo.mp4)
+![serial-monitor-short](serial-monitor-short.mp4)
 
 ## Parts
 - Arduino Uno
@@ -22,8 +23,6 @@ This circuit is a light theremin: moving my hand over a photoresistor plays the 
 | GND | − rail → divider, potentiometer other outer pin, buzzer − |
 
 ![circuit](circuit.png)
-
-![schematic](theremin-schematic.png)
 
 ## How it works
 The photoresistor and the 10 kΩ resistor form a voltage divider, so the voltage on A0 changes with the light. The Arduino's 10-bit ADC turns that 0–5 V into a number from 0 to 1023 (about 4.9 mV per step).
@@ -75,4 +74,4 @@ frequency = 130.81 × 2^(n / 12) × 2^octave
 The base lesson blinked an LED at a speed set by a potentiometer. I designed the theremin myself: auto-calibration, the note math, octave control and the Serial output.
 
 ## Credits
-Base circuit from the 2.2 lesson ([SparkFun Analog to Digital Conversion](https://learn.sparkfun.com/tutorials/analog-to-digital-conversion) and the potentiometer example). The theremin design and code are my own work.
+Base circuit from (Experiment 6: Reading a Photoresistor)[https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-6-reading-a-photoresistor] and (Experiment 2: Reading a Potentiometer)[https://learn.sparkfun.com/tutorials/sik-experiment-guide-for-arduino---v32/experiment-2-reading-a-potentiometer]. The theremin design and code are my own work.
