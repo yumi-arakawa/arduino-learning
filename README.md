@@ -15,10 +15,10 @@ lesson and build, including what broke and how I fixed it.
 | 1.3 | [Buzzer melody](outputs/sound) | tone(), frequency | ✅ |
 | MB01 | [Traffic light](outputs/traffic-light) | Combining outputs | ✅ |
 | 2.1 | [Button color cycler](inputs/buttons) | Pull-down resistors, edge detection | ✅ |
-| 2.2 | Light-adapting LED | Voltage dividers, ADC, serial communication | 🔄 In progress |
-| 2.3 | Clap switch | Digital vs. analog sensor outputs | ⬜ |
-| MB02 | Reaction-time game | millis(), random() | ⬜ |
-| 3.1 | Temperature and humidity | DHT11, LM35, libraries | ⬜ |
+| 2.2 | [Themerin](inputs/analog-inputs) | Voltage dividers, ADC, serial communication | ✅ |
+| 2.3 | [Clap switch](inputs/tilt-and-sound-sensors) | Digital vs. analog sensor outputs | ✅ |
+| MB02 | [Reaction-time game] | Combining inputs, random() | ✅ |
+| 3.1 | Temperature and humidity | DHT11, LM35, libraries | 🔄 In progress |
 | 3.2 | Water level sensor | Analog sensing, corrosion | ⬜ |
 | 3.3 | Distance sensor | Ultrasonic echo timing | ⬜ |
 | 3.4 | First library | Library Manager, example code | ⬜ |
