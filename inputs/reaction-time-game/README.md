@@ -27,7 +27,7 @@ I wanted my first project that combines several inputs and outputs and has real 
 | Jumper Wires | 14 | |
 
 ## Wiring diagram
-![Wiring](reaction-time-circuit.png)
+![Wiring](reaction-game-circuit.png)
 
 | Arduino pin | Connects to |
 | --- | --- |
