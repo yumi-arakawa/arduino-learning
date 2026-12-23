@@ -2,7 +2,7 @@
 
 A two-player reflex game: when the yellow LED lights up, the first player to press their button wins, and their LED lights up (green for A, red for B).
 
-![Demo](reaction-time.gif)
+![Demo](reaction-game.gif)
 
 ## Why I built it
 I wanted my first project that combines several inputs and outputs and has real game logic, not just "button on, LED on." The hard part is timing: the Arduino has to wait a random amount of time so nobody can predict the light, then react to whichever button is pressed first, even if the presses are milliseconds apart.
