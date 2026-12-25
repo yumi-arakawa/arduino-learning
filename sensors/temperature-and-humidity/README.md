@@ -15,24 +15,23 @@ This build reads a DHT11 humidity sensor and shows the humidity level with an RG
 ## Wiring
 | Arduino pin | Connects to |
 | --- | --- |
-| 8 | DHT11 data (out) |
-| [pin] | RGB module R |
-| [pin] | RGB module G |
-| [pin] | RGB module B |
-| A0 | LM35 VOUT (middle leg) |
-| 5V | + rail → DHT11 +, LM35 +VS |
-| GND | − rail → DHT11 −, LM35 GND, RGB module COM |
+| 7 | DHT11 data (out) |
+| 10 | RGB module R |
+| 11 | RGB module G |
+| 12 | RGB module B |
+| 5V | DHT11 + |
+| GND | − rail → DHT11 −, RGB module COM |
 
-![circuit](circuit.png)
+![circuit](humidity-light-tinkercad.png)
 
 ## How it works
-Every few seconds the Arduino asks the DHT11 for a new reading using the DHT library. The DHT11's chip measures the humidity and temperature itself and sends the finished numbers over a single data wire. The code compares the humidity to two limits and sets the RGB color:
+The Arduino asks the DHT11 for a new reading using the DHT library. The DHT11's chip measures the humidity and temperature itself and sends the finished numbers over a single data wire. The code compares the humidity to two limits and sets the RGB color:
 
 | Humidity | Color |
 | --- | --- |
-| below [X]% | Blue |
-| [X]–[Y]% | Green |
-| above [Y]% | Red |
+| below 61% | Blue |
+| 61–70% | Green |
+| above 70% | Red |
 
 To test it, I held my hand over the sensor, which traps moisture from my skin and makes the humidity rise. When I take my hand away, the humidity drops and the color goes back.
 
@@ -70,4 +69,4 @@ To test it, I held my hand over the sensor, which traps moisture from my skin an
 I used humidity instead of temperature for the comfort light, since it's much easier to change on purpose (by covering the sensor with my hand), and the DHT11 reacts to it within seconds.
 
 ## Credits
-Based on [tutorial name + link]. Everything in the challenge section is my own work. LM35 information from the [Texas Instruments LM35 datasheet](https://www.ti.com/lit/gpn/lm35).
+Based on [Interface DHT11 Module With Arduino](https://lastminuteengineers.com/dht11-module-arduino-tutorial/). Everything in the challenge section is my own work. LM35 information from the [Texas Instruments LM35 datasheet](https://www.ti.com/lit/gpn/lm35).
