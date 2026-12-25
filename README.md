@@ -18,8 +18,8 @@ lesson and build, including what broke and how I fixed it.
 | 2.2 | [Themerin](inputs/analog-inputs) | Voltage dividers, ADC, serial communication | ✅ |
 | 2.3 | [Clap switch](inputs/tilt-and-sound-sensors) | Digital vs. analog sensor outputs | ✅ |
 | MB02 | [Reaction time game](inputs/reaction-time-game) | Combining inputs, random() | ✅ |
-| 3.1 | Temperature and humidity | DHT11, LM35, libraries | 🔄 In progress |
-| 3.2 | Water level sensor | Analog sensing, corrosion | ⬜ |
+| 3.1 | [Temperature and humidity](sensors/temperature-and-humidity) | DHT11, LM35, libraries | ✅ |
+| 3.2 | Water level sensor | Analog sensing, corrosion | 🔄 In progress |
 | 3.3 | Distance sensor | Ultrasonic echo timing | ⬜ |
 | 3.4 | First library | Library Manager, example code | ⬜ |
 | 4.1 | LCD 1602 | Parallel vs. I2C | ⬜ |
